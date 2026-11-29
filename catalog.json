@@ -181,7 +181,7 @@
     "source": "external",
     "path": null,
     "repo": "https://github.com/mprnl/BS-daily-quote",
-    "ref": "v1.0.1",
+    "ref": "v1.0.0",
     "distributable": true,
     "description": "Une citation par jour, locale et déterministe. Module de référence.",
     "kit": "^0.1.0",
