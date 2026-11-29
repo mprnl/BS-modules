@@ -15,98 +15,99 @@
   },
   {
     "id": "calendar",
-    "source": "bundled",
-    "path": "modules/calendar",
-    "repo": null,
-    "ref": null,
-    "distributable": false,
-    "description": "Google Calendar : création externe, recherche non fiable.",
+    "source": "external",
+    "path": null,
+    "repo": "https://github.com/mprnl/BS-calendar",
+    "ref": "v1.0.0",
+    "distributable": true,
+    "description": "Google Calendar : création, modification, suppression, recherche.",
     "kit": "^0.1.0",
     "env": [
       "GOOGLE_CLIENT_ID",
       "GOOGLE_CLIENT_SECRET"
     ],
-    "visibility": null
+    "visibility": "public"
   },
   {
     "id": "concerts",
-    "source": "bundled",
-    "path": "modules/concerts",
-    "repo": null,
-    "ref": null,
-    "distributable": false,
+    "source": "external",
+    "path": null,
+    "repo": "https://github.com/mprnl/BS-concerts",
+    "ref": "v1.0.0",
+    "distributable": true,
     "description": "Concerts suivis et préparation terrain.",
     "kit": "^0.1.0",
     "env": [
-      "OPENWEATHERMAP_API_KEY"
+      "OPENWEATHERMAP_API_KEY",
+      "BRAVE_SEARCH_API_KEY"
     ],
-    "visibility": null
+    "visibility": "public"
   },
   {
     "id": "daily-brief",
-    "source": "bundled",
-    "path": "modules/daily-brief",
-    "repo": null,
-    "ref": null,
-    "distributable": false,
-    "description": "Job du brief du jour. Aucune page, aucun outil.",
+    "source": "external",
+    "path": null,
+    "repo": "https://github.com/mprnl/BS-daily-brief",
+    "ref": "v1.0.0",
+    "distributable": true,
+    "description": "Envoi du brief quotidien, anti-doublon du noyau.",
     "kit": "^0.1.0",
     "env": [],
-    "visibility": null
+    "visibility": "public"
   },
   {
     "id": "emails",
-    "source": "bundled",
-    "path": "modules/emails",
-    "repo": null,
-    "ref": null,
-    "distributable": false,
-    "description": "Gmail : lecture non fiable, envoi confirmé.",
+    "source": "external",
+    "path": null,
+    "repo": "https://github.com/mprnl/BS-emails",
+    "ref": "v1.0.0",
+    "distributable": true,
+    "description": "Gmail : recherche, tri, réponse et envoi.",
     "kit": "^0.1.0",
     "env": [
       "GOOGLE_CLIENT_ID",
       "GOOGLE_CLIENT_SECRET"
     ],
-    "visibility": null
+    "visibility": "public"
   },
   {
     "id": "followups",
-    "source": "bundled",
-    "path": "modules/followups",
-    "repo": null,
-    "ref": null,
-    "distributable": false,
-    "description": "Relances datées, écriture vérifiée par relecture.",
+    "source": "external",
+    "path": null,
+    "repo": "https://github.com/mprnl/BS-followups",
+    "ref": "v1.0.0",
+    "distributable": true,
+    "description": "Relances datées : programmation et notification à l'échéance.",
     "kit": "^0.1.0",
     "env": [],
-    "visibility": null
+    "visibility": "public"
   },
   {
     "id": "github",
-    "source": "bundled",
-    "path": "modules/github",
-    "repo": null,
-    "ref": null,
-    "distributable": false,
-    "description": "Issues GitHub : lecture non fiable, création externe.",
+    "source": "external",
+    "path": null,
+    "repo": "https://github.com/mprnl/BS-github",
+    "ref": "v1.0.0",
+    "distributable": true,
+    "description": "Issues GitHub : liste et création.",
     "kit": "^0.1.0",
     "env": [
       "GITHUB_TOKEN",
       "GITHUB_REPO"
     ],
-    "visibility": null
+    "visibility": "public"
   },
   {
     "id": "photo",
-    "source": "bundled",
-    "path": "modules/photo",
-    "repo": null,
-    "ref": null,
-    "distributable": false,
-    "description": "Shootings photo, écritures vérifiées par relecture.",
+    "source": "external",
+    "path": null,
+    "repo": "https://github.com/mprnl/BS-photo",
+    "ref": "v1.0.0",
+    "distributable": true,
+    "description": "Suivi des shootings photo : ajout, mise à jour, liste.",
     "kit": "^0.1.0",
     "env": [],
-    "visibility": null
+    "visibility": "public"
   },
   {
     "id": "reminders",
@@ -137,31 +138,31 @@
   },
   {
     "id": "weather",
-    "source": "bundled",
-    "path": "modules/weather",
-    "repo": null,
-    "ref": null,
-    "distributable": false,
-    "description": "Météo, lecture externe non fiable.",
+    "source": "external",
+    "path": null,
+    "repo": "https://github.com/mprnl/BS-weather",
+    "ref": "v1.0.0",
+    "distributable": true,
+    "description": "Météo actuelle d'une ville, fournie par le contexte du noyau.",
     "kit": "^0.1.0",
     "env": [
       "OPENWEATHERMAP_API_KEY"
     ],
-    "visibility": null
+    "visibility": "public"
   },
   {
     "id": "web",
-    "source": "bundled",
-    "path": "modules/web",
-    "repo": null,
-    "ref": null,
-    "distributable": false,
-    "description": "Recherche web et métadonnées de page, non fiable.",
+    "source": "external",
+    "path": null,
+    "repo": "https://github.com/mprnl/BS-web",
+    "ref": "v1.0.0",
+    "distributable": true,
+    "description": "Recherche web et métadonnées de page.",
     "kit": "^0.1.0",
     "env": [
       "BRAVE_SEARCH_API_KEY"
     ],
-    "visibility": null
+    "visibility": "public"
   },
   {
     "id": "watch-later",
