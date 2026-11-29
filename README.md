@@ -10,20 +10,20 @@ integrés au monorepo (`bundled`) ou installables depuis leur propre dépôt
 
 | id | source | emplacement | distribue | env |
 | --- | --- | --- | --- | --- |
-| `accreditations` | bundled | `modules/accreditations` | `v1.0.0` | `GROQ_API_KEY` |
-| `calendar` | external | `mprnl/BS-calendar` `v1.0.0` | oui | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` |
-| `concerts` | external | `mprnl/BS-concerts` `v1.0.0` | oui | `OPENWEATHERMAP_API_KEY`, `BRAVE_SEARCH_API_KEY` |
-| `daily-brief` | external | `mprnl/BS-daily-brief` `v1.0.0` | oui | — |
-| `emails` | external | `mprnl/BS-emails` `v1.0.0` | oui | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` |
-| `followups` | external | `mprnl/BS-followups` `v1.0.0` | oui | — |
-| `github` | external | `mprnl/BS-github` `v1.0.0` | oui | `GITHUB_TOKEN`, `GITHUB_REPO` |
-| `photo` | external | `mprnl/BS-photo` `v1.0.0` | oui | — |
+| `accreditations` | bundled | `modules/accreditations` | `v1.0.1` | `GROQ_API_KEY` |
+| `calendar` | external | `mprnl/BS-calendar` `v1.0.1` | oui | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` |
+| `concerts` | external | `mprnl/BS-concerts` `v1.0.1` | oui | `OPENWEATHERMAP_API_KEY`, `BRAVE_SEARCH_API_KEY` |
+| `daily-brief` | external | `mprnl/BS-daily-brief` `v1.0.1` | oui | — |
+| `emails` | external | `mprnl/BS-emails` `v1.0.1` | oui | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` |
+| `followups` | external | `mprnl/BS-followups` `v1.0.1` | oui | — |
+| `github` | external | `mprnl/BS-github` `v1.0.1` | oui | `GITHUB_TOKEN`, `GITHUB_REPO` |
+| `photo` | external | `mprnl/BS-photo` `v1.0.1` | oui | — |
 | `reminders` | bundled | `modules/reminders` | — | — |
 | `schedule` | bundled | `modules/schedule` | — | `CESAR_USERNAME`, `CESAR_PASSWORD` |
-| `weather` | external | `mprnl/BS-weather` `v1.0.0` | oui | `OPENWEATHERMAP_API_KEY` |
-| `web` | external | `mprnl/BS-web` `v1.0.0` | oui | `BRAVE_SEARCH_API_KEY` |
+| `weather` | external | `mprnl/BS-weather` `v1.0.1` | oui | `OPENWEATHERMAP_API_KEY` |
+| `web` | external | `mprnl/BS-web` `v1.0.1` | oui | `BRAVE_SEARCH_API_KEY` |
 | `watch-later` | external | `mprnl/BS-watch-later` `v1.0.1` | oui | — |
-| `daily-quote` | external | `mprnl/BS-daily-quote` `v1.0.0` | oui | — |
+| `daily-quote` | external | `mprnl/BS-daily-quote` `v1.0.1` | oui | — |
 
 ## Regles
 
